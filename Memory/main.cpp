@@ -1,4 +1,19 @@
-﻿#include <SFML/Graphics.hpp>
+﻿/******************************************************************************
+ * Tytuł       : Memory
+ * Autor       : Wojciech Majchrzak
+ * Klasa       : 3 TIP
+ * Data        : 2026-02-20
+ * Wersja      : 1.0
+ * Opis        : Program z grą Memory, w której gracz musi znaleźć pary kart. 
+ *               Po odkryciu wszystkich kart gracz wygrywa. Program 
+ *               wykorzystuje bibliotekę SFML do tworzenia okna i obsługi 
+ *               grafiki. 
+ * Zależności  : C++17 lub nowszy
+ * Kompilacja  : g++ main.cpp -o main
+ * Uruchomienie: ./main
+ * Kontakt     : w.majchrzak@zset.leszno.pl
+ ******************************************************************************/
+#include <SFML/Graphics.hpp>
 #include <vector>
 #include <algorithm>
 #include <random>
